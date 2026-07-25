@@ -21,9 +21,9 @@
   },
   "dependencies": {
     "@discordjs/rest": "0.4.1",
-    "@docusaurus/core": "^2.2.0",
-    "@docusaurus/preset-classic": "^2.2.0",
-    "@easyops-cn/docusaurus-search-local": "^0.26.1",
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local": "^0.55.2",
     "@mdx-js/react": "^1.6.21",
     "@octokit/rest": "^18.12.0",
     "@svgr/webpack": "^6.5.1",
